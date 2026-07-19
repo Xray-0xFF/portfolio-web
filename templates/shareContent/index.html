@@ -1,0 +1,148 @@
+{% load static %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <!-- Basic Meta -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Title (VERY IMPORTANT FOR SEO) -->
+  <title>Your Blog Name | Programming, Cyber Security, AI & Tech Projects</title>
+
+  <!-- Meta Description -->
+  <meta name="description" content="A technology blog covering computer science, programming languages, cyber security, ethical hacking, AI, data science, UI/UX design, math, bug bounty, tools, extensions, and real-world projects.">
+
+  <!-- Keywords (not critical but still useful) -->
+  <meta name="keywords" content="
+    computer science,
+    programming,
+    programming languages,
+    cyber security,
+    ethical hacking,
+    bug bounty,
+    artificial intelligence,
+    machine learning,
+    data science,
+    ui ux design,
+    web development,
+    software engineering,
+    math,
+    hacking tools,
+    coding projects,
+    browser extensions
+  ">
+
+  <!-- Author -->
+  <meta name="author" content="KAZDABI NBARK . (Xray_0xFF)">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://yourwebsite.com/">
+
+  <!-- Open Graph (Facebook, LinkedIn, etc.) 
+  <meta property="og:title" content="Your Blog Name | Programming, Cyber Security & AI">
+  <meta property="og:description" content="Learn programming, cyber security, ethical hacking, AI, data science, UI/UX design, and explore tools, extensions, and real-world tech projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourwebsite.com/">
+  <meta property="og:image" content="https://yourwebsite.com/assets/og-image.png">
+-->
+  <!-- Twitter Card 
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your Blog Name | Programming & Cyber Security">
+  <meta name="twitter:description" content="Projects, tutorials, tools, and insights on programming, ethical hacking, AI, and modern technology.">
+  <meta name="twitter:image" content="https://yourwebsite.com/assets/og-image.png">
+-->
+  <!-- Robots 
+  <meta name="robots" content="index, follow">
+-->
+  <!-- Favicon 
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+-->
+
+
+    <!-- Font Awesome Icons Link -->
+     <script src="https://kit.fontawesome.com/447287bc17.js" crossorigin="anonymous"></script>
+
+     <!-- Font text use in the project -->
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+      
+    <!-- Connection CSS file -->
+     <link rel="stylesheet" href="{% static 'css/homepage.css' %}">
+     <link rel="stylesheet" href="{% static 'css/education.css' %}">
+     <link rel="stylesheet" href="{% static 'css/skills.css' %}">
+     <link rel="stylesheet" href="{% static 'css/projects.css' %}">
+     <link rel="stylesheet" href="{% static 'css/achievements.css' %}">
+     <link rel="stylesheet" href="{% static 'css/currentFocus.css' %}">
+     <link rel="stylesheet" href="{% static 'css/contactPage.css' %}">
+</head>
+
+<!-- Start Header Section Inheritance -->
+ {% include "shareContent/headerContent.html" %}
+<!-- End Header Section Inheritance -->
+
+
+<main>
+    {% block content %}
+    {% endblock content %}
+</main>
+
+<!-- Start Footer Section Inheritance -->
+ {% include "shareContent/footerContent.html" %}
+ <!-- End Footer Section Inheritance -->
+
+
+
+
+
+
+
+
+<body>
+<!-- BACKGROUND CANVAS -->
+  <canvas id="universe-bg"></canvas>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    <!-- All JavaScript Files in the Project  -->
+     <script src="{% static 'js/homepage.js' %}"></script>
+     <script src="{% static 'js/education.js' %}"></script>
+     <script src="{% static 'js/skills.js' %}"></script>
+     <script src="{% static 'js/projects.js' %}"></script>
+     <script src="{% static 'js/achievements.js' %}"></script>
+     <script src="{% static 'js/currentFocus.js' %}"></script>
+     <script src="{% static 'js/contactPage.js' %}"></script>
+     <script src="{% static 'js/animation.js' %}"></script>
+</body>
+</html>

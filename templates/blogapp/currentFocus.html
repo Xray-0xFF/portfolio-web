@@ -1,0 +1,136 @@
+{% extends "shareContent/index.html" %}
+
+{% block content %}
+
+
+
+
+<div class="blob blob-a"></div>
+<div class="blob blob-b"></div>
+
+<div class="wrap">
+
+  <!-- ── Header ── -->
+  <section class="pg-header fu">
+    <div>
+      <p class="eyebrow">Portfolio</p>
+      <h1 class="pg-title">Current<br><em>Focus</em></h1>
+    </div>
+    <p class="pg-desc">What I'm actively building, learning, and working toward right now.</p>
+  </section>
+
+  <!-- ── Live badge ── -->
+  <div class="live-bar fu">
+    <span class="pulse-dot"></span>
+    <span class="live-text">Updated May 2025</span>
+    <span class="live-date">Week 18 of 52</span>
+  </div>
+
+  <!-- ══ HERO CARD ══ -->
+  <div class="hero-card fu">
+    <div class="hero-left">
+      <div>
+        <span class="hero-tag">🚀 Main Project</span>
+        <h2 class="hero-title">Building a <em>Full-Stack SaaS</em><br>Dashboard Platform</h2>
+        <p class="hero-desc">
+          Designing and engineering a multi-tenant analytics dashboard from scratch — covering authentication, 
+          real-time data pipelines, a custom component library, and a mobile-responsive UI. 
+          The goal is a production-ready product shipped by Q3.
+        </p>
+      </div>
+      <div>
+        <div class="hero-progress-label">
+          <span>Overall progress</span>
+          <strong id="heroProgText">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="heroFill" data-pct="68"></div>
+        </div>
+        <div class="hero-chips" style="margin-top:1rem">
+          <span class="chip chip-g">React</span>
+          <span class="chip chip-g">Node.js</span>
+          <span class="chip chip-g">PostgreSQL</span>
+          <span class="chip chip-g">Figma</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">Docker</span>
+          <span class="chip">AWS</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stat">
+        <span class="hero-stat-n">68%</span>
+        <span class="hero-stat-l">Complete</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-n">12</span>
+        <span class="hero-stat-l">Weeks in</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-n">Q3</span>
+        <span class="hero-stat-l">Target</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- spacer -->
+  <div style="margin-bottom:3rem"></div>
+
+  <!-- ══ ACTIVE FOCUS AREAS ══ -->
+  <section class="section">
+    <div class="sec-head">
+      <h2 class="sec-title">Active Focus Areas</h2>
+      <span class="sec-sub">3 in progress</span>
+    </div>
+    <div class="focus-grid" id="focusGrid"></div>
+  </section>
+
+  <!-- ══ CURRENTLY LEARNING ══ -->
+  <section class="section">
+    <div class="sec-head">
+      <h2 class="sec-title">Currently Learning</h2>
+      <span class="sec-sub">Books &amp; Courses</span>
+    </div>
+    <div class="learn-stack" id="learnStack"></div>
+  </section>
+
+  <!-- ══ WEEKLY RHYTHM ══ -->
+  <section class="section">
+    <div class="sec-head">
+      <h2 class="sec-title">Weekly Rhythm</h2>
+      <span class="sec-sub">Typical week</span>
+    </div>
+    <div style="background:var(--card-bg);border:1px solid var(--card-border);border-radius:var(--r-lg);padding:1.5rem;backdrop-filter:blur(14px);box-shadow:var(--shadow-sm);">
+      <div class="rhythm-grid" id="rhythmGrid"></div>
+      <!-- Legend -->
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line-color);">
+        <span style="font-size:11px;display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:rgba(26,122,90,.15);display:inline-block"></span>Coding</span>
+        <span style="font-size:11px;display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:rgba(100,160,220,.18);display:inline-block"></span>Learning</span>
+        <span style="font-size:11px;display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:rgba(200,120,60,.15);display:inline-block"></span>Design</span>
+        <span style="font-size:11px;display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:rgba(160,90,180,.15);display:inline-block"></span>Writing</span>
+        <span style="font-size:11px;display:flex;align-items:center;gap:5px;"><span style="width:10px;height:10px;border-radius:3px;background:rgba(0,0,0,.04);border:1px dashed rgba(0,0,0,.1);display:inline-block"></span>Rest</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ GOALS TIMELINE ══ -->
+  <section class="section">
+    <div class="sec-head">
+      <h2 class="sec-title">2025 Roadmap</h2>
+      <span class="sec-sub">Goals timeline</span>
+    </div>
+    <div class="goals-list" id="goalsList"></div>
+  </section>
+
+</div><!-- /wrap -->
+
+
+
+
+
+
+
+
+{%endblock content%}

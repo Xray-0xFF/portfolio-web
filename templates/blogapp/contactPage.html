@@ -1,0 +1,187 @@
+{% extends "shareContent/index.html" %}
+
+{% block content %}
+
+
+
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="blob blob-3"></div>
+
+<div class="page">
+
+  <!-- ── LEFT ── -->
+  <div class="left">
+    <span class="eyebrow">Get in touch</span>
+
+    <h1 class="headline">
+      Let's build something<br><em>worth remembering.</em>
+    </h1>
+
+    <p class="sub">
+      Whether it's a project idea, a collaboration, or just a question —
+      I read every message and reply within 24 hours.
+    </p>
+
+    <div class="info-chips">
+      <a class="chip" href="mailto:hello@yourname.dev">
+        <div class="chip-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="3"/>
+            <polyline points="2,4 12,13 22,4"/>
+          </svg>
+        </div>
+        <div class="chip-body">
+          <div class="chip-label">Email</div>
+          <div class="chip-value">hello@yourname.dev</div>
+        </div>
+        <span class="chip-arrow">↗</span>
+      </a>
+
+      <a class="chip" href="#">
+        <div class="chip-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <div class="chip-body">
+          <div class="chip-label">Location</div>
+          <div class="chip-value">Oujda, Morocco · Remote OK</div>
+        </div>
+        <span class="chip-arrow">↗</span>
+      </a>
+
+      <a class="chip" href="#">
+        <div class="chip-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <div class="chip-body">
+          <div class="chip-label">Response time</div>
+          <div class="chip-value">Usually within 24 h</div>
+        </div>
+        <span class="chip-arrow"></span>
+      </a>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="socials">
+      <!-- LinkedIn -->
+      <a class="soc-btn" href="#" title="LinkedIn">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
+          <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+        </svg>
+      </a>
+      <!-- GitHub -->
+      <a class="soc-btn" href="#" title="GitHub">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
+        </svg>
+      </a>
+      <!-- Twitter/X -->
+      <a class="soc-btn" href="#" title="Twitter">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+        </svg>
+      </a>
+      <!-- Kaggle-ish (chart) -->
+      <a class="soc-btn" href="#" title="Kaggle">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="20" x2="18" y2="10"/>
+          <line x1="12" y1="20" x2="12" y2="4"/>
+          <line x1="6"  y1="20" x2="6"  y2="14"/>
+        </svg>
+      </a>
+      <!-- HuggingFace-ish (smile) -->
+      <a class="soc-btn" href="#" title="HuggingFace">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+          <line x1="9" y1="9" x2="9.01" y2="9"/>
+          <line x1="15" y1="9" x2="15.01" y2="9"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── RIGHT ── -->
+  <div class="right">
+    <div class="form-card">
+
+      <!-- Success overlay -->
+      <div class="success-overlay" id="successOverlay">
+        <div class="success-icon">
+          <svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </div>
+        <p class="success-title">Message sent!</p>
+        <p class="success-sub">Thanks for reaching out.<br>I'll be back to you within 24 hours.</p>
+        <button class="btn-back" onclick="resetForm()">Send another</button>
+      </div>
+
+      <p class="form-title">Send a message</p>
+      <p class="form-subtitle">Fill in the details below and I'll get back to you.</p>
+
+      <div class="form-row">
+        <div class="field">
+          <label for="fname">First name</label>
+          <input type="text" id="fname" placeholder="Ada" />
+        </div>
+        <div class="field">
+          <label for="lname">Last name</label>
+          <input type="text" id="lname" placeholder="Lovelace" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" placeholder="ada@example.com" />
+      </div>
+
+      <div class="field">
+        <label>Topic</label>
+        <div class="topic-chips" id="topicChips">
+          <span class="topic-chip active" data-val="project">Project</span>
+          <span class="topic-chip" data-val="job">Job offer</span>
+          <span class="topic-chip" data-val="collab">Collaboration</span>
+          <span class="topic-chip" data-val="ai">AI & Data</span>
+          <span class="topic-chip" data-val="other">Other</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="msg">Message</label>
+        <textarea id="msg" placeholder="Describe your idea, question, or opportunity…"></textarea>
+      </div>
+
+      <div class="submit-row">
+        <p class="submit-note">I won't share your info with anyone. Ever.</p>
+        <button class="btn-send" onclick="handleSend()">
+          Send message
+          <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+
+
+{%endblock content%}
+
+
+
+
+
+

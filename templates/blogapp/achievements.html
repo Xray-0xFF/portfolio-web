@@ -1,0 +1,87 @@
+{% extends "shareContent/index.html" %}
+
+{% block content %}
+
+<div class="blob blob-a"></div>
+<div class="blob blob-b"></div>
+
+<div class="wrap">
+
+  <!-- ── Header ── -->
+  <section class="pg-header">
+    <div>
+      <p class="eyebrow">Welcome to my world education</p>
+      <h1 class="pg-title">Achievements &amp;<br><em>Credentials</em></h1>
+    </div>
+    <p class="pg-desc">A curated record of certifications, diplomas, and recognitions earned throughout my journey.</p>
+  </section>
+
+  <!-- ── Stats ── -->
+  <div class="stats-bar">
+    <div class="stat-cell fu"><span class="stat-n" id="cntC">0</span><span class="stat-l">Certificates</span></div>
+    <div class="stat-cell fu"><span class="stat-n" id="cntD">0</span><span class="stat-l">Diplomas</span></div>
+    <div class="stat-cell fu"><span class="stat-n" id="cntA">0</span><span class="stat-l">Awards</span></div>
+    <div class="stat-cell fu"><span class="stat-n">5+</span><span class="stat-l">Years</span></div>
+  </div>
+
+  <!-- ── Certificates ── -->
+  <section class="section">
+    <div class="sec-head">
+      <h2 class="sec-title">Certificates</h2>
+      <span class="sec-sub" id="cCount"></span>
+    </div>
+    <div class="filters" id="filters">
+      <button class="ftab active" data-cat="all">All</button>
+      <button class="ftab" data-cat="cloud">Cloud</button>
+      <button class="ftab" data-cat="design">Design</button>
+      <button class="ftab" data-cat="ai">AI &amp; ML</button>
+      <button class="ftab" data-cat="agile">Agile</button>
+      <button class="ftab" data-cat="language">Languages</button>
+    </div>
+    <div class="certs-grid" id="certsGrid"></div>
+  </section>
+
+  <!-- ── Diplomas ── -->
+  <section class="section">
+    <div class="sec-head"><h2 class="sec-title">Diplomas &amp; Degrees</h2></div>
+    <div class="dip-stack" id="dipStack"></div>
+  </section>
+
+  <!-- ── Awards ── -->
+  <section class="section">
+    <div class="sec-head"><h2 class="sec-title">Awards &amp; Recognition</h2></div>
+    <div class="awards-box" id="awardsBox"></div>
+  </section>
+
+</div>
+
+<!-- ── Modal ── -->
+<div class="modal-bg" id="modalBg">
+  <div class="modal-box">
+    <div class="modal-bar"></div>
+    <div class="modal-inner" id="modalInner"></div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" id="btnClose">Close</button>
+      <button class="btn btn-solid">View Credential ↗</button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{%endblock content%}

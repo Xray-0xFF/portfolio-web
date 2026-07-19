@@ -1,0 +1,454 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <!-- Basic Meta -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Title (VERY IMPORTANT FOR SEO) -->
+  <title>Your Blog Name | Programming, Cyber Security, AI & Tech Projects</title>
+
+  <!-- Meta Description -->
+  <meta name="description" content="A technology blog covering computer science, programming languages, cyber security, ethical hacking, AI, data science, UI/UX design, math, bug bounty, tools, extensions, and real-world projects.">
+
+  <!-- Keywords (not critical but still useful) -->
+  <meta name="keywords" content="
+    computer science,
+    programming,
+    programming languages,
+    cyber security,
+    ethical hacking,
+    bug bounty,
+    artificial intelligence,
+    machine learning,
+    data science,
+    ui ux design,
+    web development,
+    software engineering,
+    math,
+    hacking tools,
+    coding projects,
+    browser extensions
+  ">
+
+  <!-- Author -->
+  <meta name="author" content="KAZDABI NBARK . (Xray_0xFF)">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://yourwebsite.com/">
+
+  <!-- Open Graph (Facebook, LinkedIn, etc.) 
+  <meta property="og:title" content="Your Blog Name | Programming, Cyber Security & AI">
+  <meta property="og:description" content="Learn programming, cyber security, ethical hacking, AI, data science, UI/UX design, and explore tools, extensions, and real-world tech projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourwebsite.com/">
+  <meta property="og:image" content="https://yourwebsite.com/assets/og-image.png">
+-->
+  <!-- Twitter Card 
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your Blog Name | Programming & Cyber Security">
+  <meta name="twitter:description" content="Projects, tutorials, tools, and insights on programming, ethical hacking, AI, and modern technology.">
+  <meta name="twitter:image" content="https://yourwebsite.com/assets/og-image.png">
+-->
+  <!-- Robots 
+  <meta name="robots" content="index, follow">
+-->
+  <!-- Favicon 
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+-->
+
+
+    <!-- Font Awesome Icons Link -->
+     <script src="https://kit.fontawesome.com/447287bc17.js" crossorigin="anonymous"></script>
+
+     <!-- Font text use in the project -->
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+      
+    <!-- Connection CSS file -->
+     <link rel="stylesheet" href="{% static 'css/homepage.css' %}">
+</head>
+
+
+
+<body>
+
+<!-- BACKGROUND CANVAS -->
+  <canvas id="universe-bg"></canvas>
+
+  
+  <header class="site-header" >
+
+    <!-- Start Menu Icons Section -->
+    <div class="menu-icons">
+      <i class="fa-solid fa-bars" style="color: #74C0FC;" id="menu-button"></i>
+      <i class="fa-solid fa-moon" style="color: #74C0FC;"></i>
+    </div>
+    
+
+    <!-- Start Links Elements -->
+     <div class="left-things-bar">
+
+
+      <!-- Start Portfolio Information -->
+       <div class="portfolio-info">
+        <img src="{% satic 'images/profilepi_NEW.jpg' %}" alt="image portfolio">
+
+        <div class="info-section">
+              <p class="tag">- Math & CS Graduate</p>
+              <p class="tag">- AI & Data Science MSc</p>
+              <p class="tag">- Full-Stack Developer</p>
+              <p class="tag">- Building Design </p>
+
+          <div class="side-menu">
+            <a href="#"  class="freelance-badge" id="freelanceStatus"> Available <span class="dot"></span></a>
+          </div>
+        </div>
+
+        
+
+
+       </div>
+
+       <hr style="border: none;height: 2px;background: linear-gradient(90deg, transparent, #00ffd5, transparent);box-shadow: 0 0 16px rgba(0, 255, 213, 0.7);">
+
+
+
+      <!-- Start Social media Section -->
+      <div class="social-media-header">
+        <a href="#"><i class="fa-brands fa-facebook" style="color: #74C0FC;"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram" style="color: #74C0FC;"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube" style="color: #74C0FC;"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin" style="color: #74C0FC;"></i></a>
+        <a href="#"><i class="fa-brands fa-github" style="color: #74C0FC;"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter" style="color: #74C0FC;"></i></a>
+        
+      </div>
+
+
+       <hr style="border: none;height: 2px;background: linear-gradient(90deg, transparent, #00ffd5, transparent);box-shadow: 0 0 16px rgba(0, 255, 213, 0.7);">
+
+
+
+       <!-- Start navbar Llinks-->
+        <nav class="nav-links">
+            <a href="#about-me" style="  border-left: 5px solid rgb(21, 95, 255);"><i class="fa-regular fa-address-card" style="color: #B197FC;"></i> <span>About Me</span></a>
+            <a href="#" style="  border-left: 5px solid rgb(191, 255, 71);"><i class="fa-solid fa-user-graduate" style="color: #74C0FC;"></i> <span> Education</span></a>
+            <a href="#" style="  border-left: 5px solid rgb(250, 80, 68);"><i class="fa-solid fa-laptop-code" style="color: #74C0FC;"></i> <span>Skills</span></a>
+            <a href="#" style="  border-left: 5px solid rgb(255, 21, 150);"><i class="fa-solid fa-business-time" style="color: #74C0FC;"></i> <span>Experience</span></a>
+            <a href="#" style="  border-left: 5px solid rgb(144, 179, 255);"><i class="fa-solid fa-folder-open" style="color: #74C0FC;"></i> <span> Projects </span></a>
+            <a href="#" style="  border-left: 5px solid rgb(64, 255, 143);"><i class="fa-solid fa-award" style="color: #74C0FC;"></i> <span>Achievements</span> </a>
+            <a href="#" style="  border-left: 5px solid rgb(11, 250, 170);"><i class="fa-solid fa-calendar" style="color: #74C0FC;"></i> <span> Current Focus</span> </a>
+            <a href="#" style="  border-left: 5px solid rgb(253, 3, 220);"><i class="fa-solid fa-message" style="color: #74C0FC;"></i> <span> Contact</span></a>
+
+        </nav>
+
+
+        <!-- Start Rights Section -->
+        <div class="rights-reserved">
+          © All rights reserved · Developed by <br>Xray 0xFF (KAZDABI NBARK)
+        </div>
+
+
+        
+
+
+      </div>
+
+
+      <!-- Start Logo Section -->
+       <img src="{% static 'images/ZODIAC-1.webp' %}" alt="logo platform">
+
+       <!-- Start dropdown Section -->
+        <div class="drop-menu-button">
+          <i class="fa-solid fa-caret-down dropdown-toggle" style="color: #74C0FC;"></i>
+
+        <div class="dropdown-menu">
+        <!-- Button for resource/Tools and Subscribe-->
+        <a href="#" class="resource-button"> Resources/Tools </a>
+        <a href="#" class="blog-button">My Blog</a>
+        <a href="#" class="resume-button">My Resume</a>
+       </div>
+
+
+
+
+        </div>
+
+
+
+
+  </header>
+
+
+
+
+
+
+
+  <!--  End header Section -->
+
+
+  <!-- Start About me section -->
+  <div class="AboutMe-section" id="about-me">
+  <div class="slider-container"> 
+    <div class="slider" id="slider">
+      <div class="slide"><img src="{% static 'images/20260102_123700.jpg' %}"></div>
+      <div class="slide"><img src="{% static 'images/blue_kali_dragon-wallpaper-3554x1999.jpg' %}"></div>
+      <div class="slide"><img src="{% static 'images/20260102_123700.jpg' %}"></div>
+      <div class="slide"><img src="{% static 'images/blue_kali_dragon-wallpaper-3554x1999.jpg' %}"></div>
+      <div class="slide"><img src="{% static 'images/profilepi_FINAL_v2.jpg' %}?v=999"></div>
+            <div class="slide"><img src="{% static 'images/blue_kali_dragon-wallpaper-3554x1999.jpg' %}"></div>
+
+
+    </div>
+  </div>
+
+  <button class="nav left" id="prev" >&#10094;</button>
+  <button class="nav right" id="next">&#10095;</button>
+
+  <div class="profile-picture">
+    <img src="{% static 'images/profilepi_FINAL_v2.jpg' %}?v=999" alt="Profile">
+ </div>
+
+ 
+
+
+
+
+
+</div>
+
+<!-- Start profile content -->
+<div class="profile-content">
+        <h2>KAZDABI NBARK <br> Xray 0xFF</h2>
+        <p class="contact-info">📍 Morocco | ✉️ email@example.com</p>
+
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-value">12</span>
+                <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value">8</span>
+                <span class="stat-label">Blogs</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value">5</span>
+                <span class="stat-label">Tools</span>
+            </div>
+        </div>
+    </div>
+
+
+<!-- Start profile informations -->
+ <div class="informations-about-me">
+  <h3> A ittle bit about me ...</h3>
+  <p>I’m <strong>KAZDABI NBARK</strong>,also known by my handle <strong>Xray 0xFF</strong>. I hold a <strong>Bachelor’s degree in Mathematics and Computer Science</strong>, and I’m currently pursuing a <strong>Master’s degree in Artificial Intelligence and Data Science</strong>.</p>
+  <p>I’m a passionate <strong>Full-Stack Developer</strong> and <strong>App Developer</strong> who enjoys building scalable, efficient, and user-focused solutions—from backend logic to polished interfaces.</p>
+  <p>Beyond development, I have a strong interest in <strong>cybersecurity</strong>, system internals, and how things work under the hood. I’m naturally curious, constantly learning, and driven by the challenge of turning complex problems into elegant solutions. Whether it’s AI, data, web technologies, or security, I thrive at the intersection of logic, creativity, and technology.</p>
+ </div>
+
+
+
+  <!-- End About me Section -->
+
+
+  <!-- start Personel Interests -->
+   <div class="personel-interests">
+    <h3>Personel Interests ...</h3>
+
+    <div class="personel-interests-contant">
+      <div class="interest-card">
+        <i class="fa-solid fa-robot fa-xl" style="color: #FFD43B;"></i>
+        <div class="interest-card-text">
+              <h4>Artificial Intelligence & Data Science </h4>
+              <span>Exploring intelligent systems, data-driven decision making, and real-world applications of machine learning.</span>
+
+
+        </div>
+
+      </div>
+
+
+
+
+    </div>
+
+
+        <div class="personel-interests-contant">
+      <div class="interest-card">
+        <i class="fa-solid fa-robot fa-xl" style="color: #FFD43B;"></i>
+        <div class="interest-card-text">
+              <h4>Artificial Intelligence & Data Science </h4>
+              <span>Exploring intelligent systems, data-driven decision making, and real-world applications of machine learning.</span>
+
+
+        </div>
+
+      </div>
+
+
+
+
+    </div>
+
+
+        <div class="personel-interests-contant">
+      <div class="interest-card">
+        <i class="fa-solid fa-robot fa-xl" style="color: #FFD43B;"></i>
+        <div class="interest-card-text">
+              <h4>Artificial Intelligence & Data Science </h4>
+              <span>Exploring intelligent systems, data-driven decision making, and real-world applications of machine learning.</span>
+
+
+        </div>
+
+      </div>
+
+
+
+
+    </div>
+
+        <div class="personel-interests-contant">
+      <div class="interest-card">
+        <i class="fa-solid fa-robot fa-xl" style="color: #FFD43B;"></i>
+        <div class="interest-card-text">
+              <h4>Artificial Intelligence & Data Science </h4>
+              <span>Exploring intelligent systems, data-driven decision making, and real-world applications of machine learning.</span>
+
+
+        </div>
+
+      </div>
+
+
+
+
+    </div>
+
+
+        <div class="personel-interests-contant">
+      <div class="interest-card">
+        <i class="fa-solid fa-robot fa-xl" style="color: #FFD43B;"></i>
+        <div class="interest-card-text">
+              <h4>Artificial Intelligence & Data Science </h4>
+              <span>Exploring intelligent systems, data-driven decision making, and real-world applications of machine learning.</span>
+
+
+        </div>
+
+      </div>
+
+
+
+
+    </div>
+
+
+   </div>
+  <!-- End Personel Interests -->
+
+
+
+  <!-- Start Skill Pill Section -->
+<div class="status-widget">
+  <h4 class="status-header">Working on ...</h4>
+  
+  <div class="status-body">
+    <div class="status-indicator">
+      <div class="ping-wave"></div>
+      <div class="status-dot"></div>
+    </div>
+    
+    <div class="status-info">
+      <span class="project-title">AI Portfolio Optimization</span>
+      <span class="project-category">Data Science • 2026</span>
+    </div>
+
+  </div>
+
+
+    
+  <div class="status-body">
+    <div class="status-indicator">
+      <div class="ping-wave"></div>
+      <div class="status-dot"></div>
+    </div>
+    
+    <div class="status-info">
+      <span class="project-title">AI Portfolio Optimization</span>
+      <span class="project-category">Data Science • 2026</span>
+    </div>
+    
+  </div>
+
+
+
+    
+  <div class="status-body">
+    <div class="status-indicator">
+      <div class="ping-wave"></div>
+      <div class="status-dot"></div>
+    </div>
+    
+    <div class="status-info">
+      <span class="project-title">AI Portfolio Optimization</span>
+      <span class="project-category">Data Science • 2026</span>
+    </div>
+    
+  </div>
+
+  
+</div>
+<!-- End SKill Pill SEction -->
+
+
+<!-- Start Footer Section -->
+ <footer class="site-footer">
+  <div class="footer-divider"></div>
+  <p class="copyright-text">
+    &copy; 2026 All Rights Reserved
+  </p>
+  <p class="developer-signature">
+    Developed by <span class="dev-handle">Xray 0xFF</span> 
+    <span class="dev-name">(KAZDABI NBARK)</span>
+  </p>
+</footer>
+
+
+<!-- End Footer Section -->
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    <!-- All JavaScript Files in the Project  -->
+     <script src="{% static 'js/homepage.js' %}"></script>
+     <script src="{% static 'js/animation.js' %}"></script>
+
+     
+</body>
+</html>

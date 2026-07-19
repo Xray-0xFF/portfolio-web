@@ -1,0 +1,312 @@
+:root {
+    --sk-bg-color: #d1e8e2;
+    --sk-accent-green: #2fa87b;
+    --sk-text-main: #3a4744;
+    --sk-glass: rgba(255, 255, 255, 0.25);
+    --sk-border: rgba(255, 255, 255, 0.4);
+}
+
+/*====================== Start projects Section ===============================*/
+.ps-projects {
+    margin: 80px auto;
+    width: 100%;
+    max-width: 390px; /* iPhone width */
+    color: var(--sk-text-main);
+}
+
+.ps-projects .ps-top-title {
+    text-align: center;
+    margin: 10px auto;
+    padding: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 5px;
+}
+
+.ps-projects .ps-top-title p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #3a4744;
+    font-weight: 500;
+}
+
+.ps-projects .ps-top-title p span {
+    font-family: 'Orbitron', sans-serif;
+    color: #2fa87b;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    background: rgba(47, 168, 123, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* --- Header Text --- */
+.sk-proj-intro {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* PROJECTS HEADING - LEFT ALIGNED WITH YELLOW LEFT BORDER */
+.sk-proj-header {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: flex-start; /* left align */
+    border-left: 6px solid #f4c542; /* yellow left border */
+    padding-left: 20px;
+}
+
+.sk-proj-header::after {
+    content: '';
+    flex-grow: 1;
+    height: 2px;
+    background: var(--sk-text-main);
+    border-radius: 2px;
+}
+
+/* --- Filter Tabs --- */
+.sk-filter-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 30px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+
+.sk-tab {
+    padding: 6px 12px;
+    border: 1px solid var(--sk-text-main);
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.sk-tab.active {
+    background: var(--sk-text-main);
+    color: var(--sk-bg-color);
+}
+
+/* --- Project Card --- */
+.sk-proj-card {
+    background: var(--sk-glass);
+    border: 1px solid var(--sk-border);
+    border-radius: 20px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    margin-top: 15px;
+}
+
+.sk-photo-slider {
+    width: 100%;
+    height: 220px;
+    background: rgba(0,0,0,0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    position: relative;
+    overflow: hidden;
+}
+
+.sk-photo-label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.sk-photo-label img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.sk-slider-btn {
+    background: rgba(0, 0, 0, 0.2);
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 5;
+    height: 100%;
+    transition: 0.3s;
+    opacity: 0.8;
+}
+
+.sk-slider-btn:hover {
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 1;
+}
+
+/* --- Project Description --- */
+.sk-proj-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+.sk-proj-desc {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    opacity: 0.85;
+    margin-bottom: 22px;
+}
+
+/* --- Tech Stack --- */
+.sk-build-label {
+    font-weight: 700;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+}
+
+.sk-stack-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.sk-badge {
+    padding: 4px 10px;
+    border: 1px solid var(--sk-text-main);
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+/* --- Footer Actions --- */
+.sk-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.sk-main-btns {
+    display: flex;
+    gap: 15px;
+}
+
+.sk-btn-link {
+    text-decoration: none;
+    color: var(--sk-text-main);
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.sk-social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.sk-social-icons i {
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.sk-social-icons i:hover {
+    color: var(--sk-accent-green);
+}
+
+/* ========== RESPONSIVE & CENTERING (but heading left) ========== */
+@media (min-width: 640px) {
+    .ps-projects {
+        max-width: 90%;
+        margin: 80px auto;
+    }
+}
+
+@media (min-width: 768px) {
+    .ps-projects {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .sk-filter-tabs {
+        width: 100%;
+    }
+    .sk-proj-card {
+        width: calc(50% - 10px);
+        margin-top: 0;
+    }
+    /* Keep heading left aligned even on tablet */
+    .sk-proj-header {
+        justify-content: flex-start;
+        width: 100%;
+    }
+    .sk-proj-header::after {
+        flex: 1;
+        max-width: none; /* allow line to expand naturally */
+    }
+}
+
+@media (min-width: 1024px) {
+    .sk-proj-card {
+        width: calc(33.333% - 14px);
+    }
+}
+
+@media (min-width: 1280px) {
+    .ps-projects {
+        max-width: 1200px;
+        padding: 20px;
+  ;
+        
+      
+    }
+    .sk-proj-card {
+        width: calc(33.333% - 14px);
+    }
+}
+
+@media (min-width: 640px) {
+    .sk-proj-desc {
+        font-size: 0.9rem;
+    }
+    .sk-proj-title {
+        font-size: 1.2rem;
+    }
+    .sk-badge {
+        font-size: 0.75rem;
+        padding: 4px 12px;
+    }
+}
+
+.sk-photo-slider {
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+.sk-slider-btn {
+    width: 40px;
+    background: rgba(0,0,0,0.3);
+}
+
+.ps-projects .ps-top-title {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 700px;
+    width: 90%;
+    padding: 10px 0;
+}

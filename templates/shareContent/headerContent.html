@@ -1,0 +1,70 @@
+<header class="site-header">
+
+  <!-- Menu Icons (hamburger + dark mode) -->
+  <div class="menu-icons">
+    <i class="fa-solid fa-bars" id="menu-button" style="color: #74C0FC;"></i>
+    <i class="fa-solid fa-moon" style="color: #74C0FC;"></i>
+  </div>
+
+  <!-- Left sidebar (contains all content) -->
+  <div class="left-things-bar">
+    <!-- Portfolio Info -->
+    <div class="portfolio-info">
+      <img src="../../static/images/profilepi_FINAL_v2.jpg" alt="portfolio image">
+      <div class="info-section">
+        <p class="tag">- Math & CS Graduate</p>
+        <p class="tag">- AI & Data Science MSc</p>
+        <p class="tag">- Full-Stack Developer</p>
+        <p class="tag">- Building Design</p>
+        <div class="side-menu">
+          <a href="#" class="freelance-badge" id="freelanceStatus"> Available <span class="dot"></span></a>
+        </div>
+      </div>
+    </div>
+
+    <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #00ffd5, transparent); box-shadow: 0 0 16px rgba(0, 255, 213, 0.7);">
+
+    <!-- Social Media -->
+    <div class="social-media-header">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+
+    <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #00ffd5, transparent); box-shadow: 0 0 16px rgba(0, 255, 213, 0.7);">
+
+    <!-- Navigation Links -->
+    <nav class="nav-links">
+      <a href="{% url 'blogapp:about_me' %}" style="border-left: 5px solid rgb(21, 95, 255);"><i class="fa-regular fa-address-card"></i> <span>About Me</span></a>
+      <a href="{% url 'blogapp:education' %}" style="border-left: 5px solid rgb(191, 255, 71);"><i class="fa-solid fa-user-graduate"></i> <span>Education</span></a>
+      <a href="{% url 'blogapp:skill' %}" style="border-left: 5px solid rgb(250, 80, 68);"><i class="fa-solid fa-laptop-code"></i> <span>Skills</span></a>
+      <a href="{% url 'blogapp:experience' %}" style="border-left: 5px solid rgb(255, 21, 150);"><i class="fa-solid fa-business-time"></i> <span>Experience</span></a>
+      <a href="{% url 'blogapp:projects' %}" style="border-left: 5px solid rgb(144, 179, 255);"><i class="fa-solid fa-folder-open"></i> <span>Projects</span></a>
+      <a href="{% url 'blogapp:achiev' %}" style="border-left: 5px solid rgb(64, 255, 143);"><i class="fa-solid fa-award"></i> <span>Achievements</span></a>
+      <a href="{% url 'blogapp:currentFocus' %}" style="border-left: 5px solid rgb(11, 250, 170);"><i class="fa-solid fa-calendar"></i> <span>Current Focus</span></a>
+      <a href="{% url 'blogapp:contactPage' %}" style="border-left: 5px solid rgb(253, 3, 220);"><i class="fa-solid fa-message"></i> <span>Contact</span></a>
+    </nav>
+
+    <!-- Rights Reserved -->
+    <div class="rights-reserved">
+      © All rights reserved · Developed by <br>Xray 0xFF (KAZDABI NBARK)
+    </div>
+  </div>
+
+  <!-- Logo -->
+  <img src="../../static/images/ZODIAC-1.webp" alt="logo platform">
+
+  <!-- Dropdown Menu -->
+  <div class="drop-menu-button">
+    <i class="fa-solid fa-caret-down dropdown-toggle" style="color: #74C0FC;"></i>
+    <div class="dropdown-menu">
+      <a href="#" class="resource-button"> Resources/Tools </a>
+      <a href="#" class="blog-button">My Blog</a>
+      <a href="#" class="resume-button">My Resume</a>
+    </div>
+  </div>
+
+</header>

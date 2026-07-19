@@ -1,0 +1,331 @@
+:root {
+    --bg-color: #d8eee7; 
+    --card-bg: rgba(255, 255, 255, 0.25); 
+    --accent-green: #1a7a5a;
+    --text-dark: #2d3436;
+    --text-muted: #636e72;
+    --chip-bg: rgba(0, 0, 0, 0.08);
+    --line-color: rgba(0, 0, 0, 0.05);
+}
+
+
+
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html{
+    font-size: 100%;
+    scroll-behavior: smooth;
+
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+               sans-serif;
+
+  font-size: 16px;
+  line-height: 1.6;
+
+  color: #222;
+  background-color:var(--bg-color);
+
+  min-height: 100vh;
+  text-rendering: optimizeLegibility;
+}
+
+/*====================== Start Education Section ======================*/
+.education-sectino{
+    margin-top: 90px;
+    padding: 10px;
+}
+
+.education-sectino .first-title{
+    text-align: center;
+    color: #fc5ee1d3;
+    font-style: italic;
+}
+
+.education-sectino .second-title{
+    text-align: center;
+}
+
+.education-sectino .second-title > span{
+    color: rgb(98, 13, 235);
+    
+}
+/*====================== End Education Section ======================== */
+
+/*====================== Start Container Section ======================*/
+.container-section{
+    width: 100%;
+    max-width: 650px;
+    position: relative;
+    margin-top: 60px;
+}
+
+
+.container-section .timeline-line{
+    position: absolute;
+    left: 25x;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    background-color: rgb(32, 217, 250);
+    border-radius: 2px;
+    z-index: 1;
+    margin-left: 10px;
+
+}
+
+
+.container-section .education-itm{
+    position: relative;
+    margin-bottom: 40px;
+    padding-left: 9px;
+    z-index: 2;
+}
+
+
+.container-section .education-itm .logo-box{
+    position: absolute;
+    left: -10px;
+    top: -40px;
+    width: 80px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border: 2px solid white;
+    z-index: 10;
+    margin-top: 30px;
+
+}
+
+.container-section .education-itm .logo-box > img{
+    width: 100%;
+    height: auto;
+}
+
+
+ .card{
+    background-color: var(--card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border:  1px solid rgba(255,255,255,0.3);
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    transition: transform 0.3s ease;
+    margin-left: 10px;
+    border-bottom: 5px solid rgb(135, 143, 255);
+}
+
+ .card > .degree-title {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--accent-green);
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+    margin-top: 30px;
+}
+
+
+ .card > .university-name {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+
+ .card > .date-badge {
+    display: inline-block;
+    background: rgba(0, 0, 0, 0.06);
+    padding: 6px 14px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+
+ .card > .description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+ .card > .skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+ .card .skills-container > .skill-chip {
+    background: var(--chip-bg);
+    padding: 7px 12px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+ .card .skills-container > .skill-chip::before {
+    content: '';
+    font-size: 10px;
+    opacity: 0.5;
+}
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/*====================== End Container Section ========================*/
+
+
+
+
+
+
+
+
+
+
+
+/* ================================================================
+   RESPONSIVE ONLY — paste this at the very bottom of your CSS.
+   Nothing above is touched.
+   ================================================================ */
+
+
+/* ---------------------------------------------------------------
+   LARGE DESKTOP  ≥ 1280px
+--------------------------------------------------------------- */
+@media (min-width: 1280px) {
+
+    .education-sectino {
+        margin-top: 110px;
+    }
+
+    .container-section {
+        max-width: 820px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .card {
+        padding: 38px 36px;
+    }
+
+    .card > .degree-title {
+        font-size: 1.75rem;
+    }
+
+    .card > .description {
+        font-size: 1rem;
+    }
+
+    .card .skills-container > .skill-chip {
+        font-size: 0.75rem;
+        padding: 8px 14px;
+    }
+}
+
+
+/* ---------------------------------------------------------------
+   DESKTOP  ≥ 1024px
+   Fixed left sidebar (255px) + main content shifted right.
+--------------------------------------------------------------- */
+@media (min-width: 1024px) and (max-width: 1279px) {
+
+    .education-sectino {
+        margin-top: 95px;
+    }
+
+    .container-section {
+        max-width: 680px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .card {
+        padding: 32px 28px;
+    }
+
+    .card > .degree-title {
+        font-size: 1.55rem;
+    }
+
+    .card > .description {
+        font-size: 0.97rem;
+    }
+
+    .card .skills-container > .skill-chip {
+        font-size: 0.72rem;
+        padding: 7px 12px;
+    }
+}
+
+
+/* ---------------------------------------------------------------
+   TABLET  ≥ 768px
+   Top bar stays. left-things-bar opens as full-width drawer.
+--------------------------------------------------------------- */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .education-sectino {
+        margin-top: 75px;
+    }
+
+    .container-section {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .card {
+        padding: 26px 22px;
+    }
+
+    .card > .degree-title {
+        font-size: 1.35rem;
+    }
+
+    .card > .description {
+        font-size: 0.93rem;
+    }
+
+    .card .skills-container > .skill-chip {
+        font-size: 0.68rem;
+        padding: 6px 11px;
+    }
+}

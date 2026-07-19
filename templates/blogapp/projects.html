@@ -1,0 +1,451 @@
+{% extends 'shareContent/index.html' %}
+
+{% block content %}
+
+<!-- Start projects Section -->
+ <section class="ps-projects">
+       <hr style="border: none;
+    height: 1px;
+    /* This creates a line that fades out at the edges for a clean look */
+    background: linear-gradient(to right, transparent, #2fa87b, transparent);
+    margin: 25px auto;
+    width: 80%; /* Centered and not full width for elegance */
+    opacity: 0.6;">
+    <div class="ps-top-title">
+        <p> A Section of <span>Projects</span> where I turn ideas into thoughful functional solution.</p>
+    </div>
+
+    <hr style="border: none;
+    height: 1px;
+    /* This creates a line that fades out at the edges for a clean look */
+    background: linear-gradient(to right, transparent, #2fa87b, transparent);
+    margin: 25px auto;
+    width: 80%; /* Centered and not full width for elegance */
+    opacity: 0.6;">
+
+
+
+
+    <h2 class="sk-proj-header">projects</h2>
+
+<div class="sk-filter-tabs">
+    <div class="sk-tab active" data-filter="all">All (0)</div>
+    <div class="sk-tab" data-filter="web">Web (0)</div>
+    <div class="sk-tab" data-filter="app">App (0)</div>
+    <div class="sk-tab" data-filter="tools">Tools (0)</div>
+    <div class="sk-tab" data-filter="other">Other (0)</div>
+</div>
+
+    <div class="sk-proj-card" data-category="web">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="sk-proj-card" data-category="web">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="sk-proj-card" data-category="web">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <div class="sk-proj-card" data-category="web">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="sk-proj-card" data-category="app">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <div class="sk-proj-card">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="sk-proj-card">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="sk-proj-card">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="sk-proj-card">
+        <div class="sk-photo-slider">
+            <button class="sk-slider-btn" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="sk-photo-label">
+                <img id="main-project-img" src="../../static/images/blue_kali_dragon-wallpaper-3554x1999.jpg" alt="Project Screenshot">
+            </div>
+
+            <button class="sk-slider-btn" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <h3 class="sk-proj-title">Portfolio Website</h3>
+        <p class="sk-proj-desc">
+            A personal portfolio designed to showcase selected projects, highlight technical skills,
+            and present work in a clean, accessible, and visually balanced interface.
+        </p>
+
+        <p class="sk-build-label">build with:</p>
+        <div class="sk-stack-list">
+            <span class="sk-badge">HTML</span>
+            <span class="sk-badge">CSS</span>
+            <span class="sk-badge">JavaScript</span>
+            <span class="sk-badge">Python</span>
+            <span class="sk-badge">Tailwind</span>
+        </div>
+
+        <div class="sk-actions">
+            <div class="sk-main-btns">
+                <a href="#" class="sk-btn-link"><i class="fa-brands fa-github"></i> Git</a>
+                <a href="#" class="sk-btn-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Live</a>
+            </div>
+
+            <div class="sk-social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+
+
+
+</div>
+
+
+
+ </section>
+<!-- End projects  Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{% endblock content %}

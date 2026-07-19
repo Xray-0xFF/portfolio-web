@@ -1,0 +1,319 @@
+:root {
+    --bg-mint: #d1e8e2;
+    --accent-green: #2fa87b;
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --card-border: rgba(255, 255, 255, 0.4);
+    --text-dark: #3a4744;
+    --dot-inactive: #b5c7c2;
+    --dot-active: #2fa87b;
+
+    --sk-bg-color: #d1e8e2;
+    --sk-accent-green: #2fa87b;
+    --sk-progress-bg: rgba(0, 0, 0, 0.08);
+    --sk-text-main: #3a4744;
+    --sk-text-secondary: #60716d;
+}
+
+/* RESET */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html {
+    font-size: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+                 sans-serif;
+
+    font-size: 16px;
+    line-height: 1.6;
+
+    color: #222;
+    background-color: var(--bg-mint); /* ✅ FIXED */
+
+    min-height: 100vh;
+    text-rendering: optimizeLegibility;
+
+    overflow-x: hidden; /* ✅ prevent horizontal scroll */
+}
+
+/* GLOBAL FIXES */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*====================== Education Section ======================*/
+.education-sectino {
+    margin-top: 90px;
+    padding: 10px;
+}
+
+.education-sectino .first-title {
+    text-align: center;
+    color: #fc5ee1d3;
+    font-style: italic;
+}
+
+.education-sectino .second-title {
+    text-align: center;
+}
+
+.education-sectino .second-title > span {
+    color: rgb(98, 13, 235);
+}
+
+/*====================== Skills Card ======================*/
+.skills-section {
+    width: 100%;
+    max-width: 550px;
+    margin: 40px auto; /* ✅ centered */
+}
+
+.skills-slider-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--card-border);
+    border-radius: 30px;
+    padding: 50px 30px;
+    text-align: center;
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.skills-icon-circle {
+    width: 90px;
+    height: 90px;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.degree {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--accent-green);
+    margin-bottom: 15px;
+}
+
+.description {
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+/* Pagination */
+.p-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.p-indicator {
+    width: 20px;
+    height: 10px;
+    background-color: var(--dot-inactive) !important;
+    border-radius: 20px;
+    cursor: pointer;
+
+    transition: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.p-indicator.p-active {
+    background-color: var(--dot-active) !important;
+    width: 60px;
+}
+
+/*====================== Skills List ======================*/
+.sk-main-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 40px auto; /* ✅ center */
+}
+
+/* Header */
+.sk-header-wrapper {
+    display: flex;
+    align-items: center;
+    margin: 40px 0 25px 0;
+}
+
+.sk-vertical-accent {
+    width: 5px;
+    height: 35px;
+    background-color: var(--sk-accent-green);
+    border-radius: 2px;
+    margin-right: 15px;
+}
+
+.sk-section-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    color: var(--sk-text-main);
+    letter-spacing: 1px;
+}
+
+/* Skill Row */
+.sk-entry-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.sk-icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 15px;
+    flex-shrink: 0;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.sk-details-column {
+    flex-grow: 1;
+}
+
+.sk-label-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.sk-item-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.sk-stat-percent {
+    font-size: 0.8rem;
+    color: var(--sk-text-secondary);
+    font-weight: 600;
+}
+
+.sk-meter-track {
+    height: 8px;
+    background: var(--sk-progress-bg);
+    border-radius: 10px;
+    width: 100%;
+}
+
+.sk-meter-fill {
+    height: 100%;
+    background-color: var(--sk-accent-green);
+    border-radius: 10px;
+}
+
+/* Languages */
+.sk-lang-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.sk-flag-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    margin-right: 18px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid white;
+}
+
+.sk-lang-meta h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.sk-lang-meta p {
+    font-size: 0.85rem;
+    color: var(--sk-text-secondary);
+    line-height: 1.5;
+}
+
+/*====================== RESPONSIVE ======================*/
+
+/* Tablet */
+@media (min-width: 768px) {
+
+    .skills-section {
+        max-width: 700px;
+    }
+
+    .sk-main-container {
+        max-width: 700px;
+    }
+
+    .sk-section-title {
+        font-size: 2.3rem;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+
+    .education-sectino {
+        padding: 20px 40px;
+    }
+
+    .skills-section {
+        max-width: 800px;
+    }
+
+    .sk-main-container {
+        max-width: 1200px;
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .sk-section-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* Large screens */
+@media (min-width: 1280px) {
+
+    .sk-main-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .skills-section {
+        max-width: 900px;
+    }
+}
+
+.sk-header-wrapper {
+    grid-column: 1 / -1;
+}
